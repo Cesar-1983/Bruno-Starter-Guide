@@ -1,0 +1,62 @@
+info:
+  name: getToken
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseURL}}"
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: before-request
+      code: |-
+        // Build the body dynamically from variables
+        req.setBody({
+           status: "success",
+          access_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.token_simulado_12345",
+          expires_in: 3600
+        });
+    - type: after-response
+      code: |-
+        // Simulamos la estructura de datos que devolvería un API real
+        const respuestaSimulada = {
+          status: "success",
+          access_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.token_simulado_12345",
+          expires_in: 3600
+        };
+
+        req.getBody();
+        // Guardamos el token en una variable de entorno (o de colección)
+        bru.setEnvVar("access_token", respuestaSimulada.access_token);
+
+        console.log("Token guardado con éxito:", bru.getEnvVar("access_token"));
+    - type: tests
+      code: |-
+        // 1. Validar el código de estado HTTP
+        test("El status code debe ser 200", function() {
+          expect(res.getStatus()).to.equal(200);
+        });
+
+        // 3. Validar que el token se guardó correctamente en el entorno
+        test("El token se guardó en la variable de entorno", function() {
+          const savedToken = bru.getEnvVar("access_token");
+          expect(savedToken).to.equal(res.getBody().access_token);
+        });
+
+        // 4. Validar headers y tiempo de respuesta
+        test("Headers y rendimiento correctos", function() {
+          expect(res.getHeader("content-type")).to.include("application/json");
+          expect(res.getResponseTime()).to.be.below(1000); // menos de 1 segundo
+        });
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

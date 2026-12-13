@@ -1,0 +1,18 @@
+Ejecutar bru run con entornos
+
+bru run . -r --env DEV
+
+bru run . -r --env PROD
+
+Ejecutar una sola solicitud
+
+bru run getToken.yml -r --env DEV
+
+
+Exportar test result
+
+bru run --env DEV \  --reporter-html results.html \  --reporter-json results.json \  --reporter-junit results.xml
+
+
+Runner en version gratuita no acepta utilizar CSV o json para pruebas con parametros Postman Si
+CI no esta habilitado para la version gratuita

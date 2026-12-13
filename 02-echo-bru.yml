@@ -13,6 +13,10 @@ http:
         "title": "Bruno",
         "msg": "Loved by developers. Built for developers."
       }
+      //{
+      //  "title": "{{title}}",
+      //  "msg": "{{msg}}"
+      //}
   auth: inherit
 
 runtime:

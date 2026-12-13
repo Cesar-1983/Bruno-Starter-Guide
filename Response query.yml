@@ -1,0 +1,54 @@
+info:
+  name: Response query
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseURL}}"
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: before-request
+      code: |-
+        req.setBody({
+          "customer": {
+            "address": {
+              "city": "bangalore"
+            },
+            "orders": [
+              {
+                "id": "order-1",
+                "items": [
+                  { "id": 1, "amount": 10 },
+                  { "id": 2, "amount": 20 }
+                ]
+              },
+              {
+                "id": "order-2",
+                "items": [
+                  { "id": 3, "amount": 30 },
+                  { "id": 4, "amount": 40 }
+                ]
+              }
+            ]
+          }
+        });
+    - type: tests
+      code: |-
+        test("city is bangalore", function () {
+          expect(res("customer.address.city")).to.equal("bangalore");
+        });
+
+        bru.setVar("firstAmount", res("customer.orders.items.amount[0]"));
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

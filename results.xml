@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="01-github-api" file="01-github-api.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.419" hostname="DESKTOP-7OJAT8J" time="0.438"/>
+  <testsuite name="01-Scripting-Request-Test-Method" file="01-Scripting-Request-Test-Method.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.571"/>
+  <testsuite name="getToken" file="getToken.yml" errors="0" failures="0" skipped="0" tests="3" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.675">
+    <testcase name="El status code debe ser 200" status="pass" classname="getToken" time="0.225"/>
+    <testcase name="El token se guardó en la variable de entorno" status="pass" classname="getToken" time="0.225"/>
+    <testcase name="Headers y rendimiento correctos" status="pass" classname="getToken" time="0.225"/>
+  </testsuite>
+  <testsuite name="RequestWithToken" file="RequestWithToken.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.390"/>
+  <testsuite name="Sync requests" file="Sync requests.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.719"/>
+  <testsuite name="02-echo-bru" file="02-echo-bru.yml" errors="0" failures="0" skipped="0" tests="4" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.433">
+    <testcase name="res.status eq 200" status="pass" classname="02-echo-bru" time="0.108"/>
+    <testcase name="res.body.title eq Bruno" status="pass" classname="02-echo-bru" time="0.108"/>
+    <testcase name="body has title" status="pass" classname="02-echo-bru" time="0.108"/>
+    <testcase name="200 status code" status="pass" classname="02-echo-bru" time="0.108"/>
+  </testsuite>
+  <testsuite name="03-script-request" file="03-script-request.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.490"/>
+  <testsuite name="04-auth-request" file="04-auth-request.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.238"/>
+  <testsuite name="05-visualizer" file="05-visualizer.yml" errors="0" failures="0" skipped="0" tests="0" timestamp="2026-12-13T23:29:17.420" hostname="DESKTOP-7OJAT8J" time="0.461"/>
+  <testsuite name="Response query" file="Response query.yml" errors="0" failures="0" skipped="0" tests="1" timestamp="2026-12-13T23:29:17.421" hostname="DESKTOP-7OJAT8J" time="0.510">
+    <testcase name="city is bangalore" status="pass" classname="Response query" time="0.510"/>
+  </testsuite>
+</testsuites>

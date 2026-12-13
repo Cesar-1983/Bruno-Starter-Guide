@@ -1,0 +1,7 @@
+info:
+  name: Scripting y Tests
+  type: folder
+  seq: 6
+
+request:
+  auth: inherit

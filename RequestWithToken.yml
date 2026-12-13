@@ -1,0 +1,23 @@
+info:
+  name: RequestWithToken
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: https://httpbin.org
+  auth:
+    type: bearer
+    token: "{{access_token}}"
+
+runtime:
+  scripts:
+    - type: after-response
+      code: console.log("Token usado con éxito:", bru.getEnvVar("access_token"));
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

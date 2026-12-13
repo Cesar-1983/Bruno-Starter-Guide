@@ -1,0 +1,755 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "01-github-api.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.github.com/users/usebruno",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "api.github.com",
+            "Connection": "keep-alive",
+            "content-type": null
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "date": "Sun, 13 Dec 2026 23:29:12 GMT",
+            "content-type": "application/json; charset=utf-8",
+            "cache-control": "public, max-age=60, s-maxage=60",
+            "vary": "Accept,Accept-Encoding, Accept, X-Requested-With",
+            "etag": "W/\"fd104f7ea6d178e527ef5ed87ad8afa3dc517e1d8ab2d71d5a955d72ed4900b7\"",
+            "last-modified": "Mon, 07 Sep 2026 16:45:07 GMT",
+            "x-github-media-type": "github.v3",
+            "x-github-api-version-selected": "2022-11-28",
+            "access-control-expose-headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+            "access-control-allow-origin": "*",
+            "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+            "x-frame-options": "deny",
+            "x-content-type-options": "nosniff",
+            "x-xss-protection": "0",
+            "referrer-policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+            "content-security-policy": "default-src 'none'",
+            "server": "github.com",
+            "accept-ranges": "bytes",
+            "x-ratelimit-limit": "60",
+            "x-ratelimit-remaining": "59",
+            "x-ratelimit-used": "1",
+            "x-ratelimit-resource": "core",
+            "x-ratelimit-reset": "1797208152",
+            "content-length": "501",
+            "x-github-request-id": "F006:1689EF:140C8DB:38CDC15:6B1F2A48",
+            "x-github-edge-region": "iad"
+          },
+          "data": {
+            "login": "usebruno",
+            "id": 114530840,
+            "node_id": "O_kgDOBtOaGA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/114530840?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/usebruno",
+            "html_url": "https://github.com/usebruno",
+            "followers_url": "https://api.github.com/users/usebruno/followers",
+            "following_url": "https://api.github.com/users/usebruno/following{/other_user}",
+            "gists_url": "https://api.github.com/users/usebruno/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/usebruno/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/usebruno/subscriptions",
+            "organizations_url": "https://api.github.com/users/usebruno/orgs",
+            "repos_url": "https://api.github.com/users/usebruno/repos",
+            "events_url": "https://api.github.com/users/usebruno/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/usebruno/received_events",
+            "type": "Organization",
+            "user_view_type": "public",
+            "site_admin": false,
+            "name": "Bruno Software Inc",
+            "company": null,
+            "blog": "https://www.usebruno.com/",
+            "location": "United States of America",
+            "email": null,
+            "hireable": null,
+            "bio": null,
+            "twitter_username": null,
+            "public_repos": 38,
+            "public_gists": 0,
+            "followers": 650,
+            "following": 0,
+            "created_at": "2022-09-27T20:50:24Z",
+            "updated_at": "2026-09-07T16:45:07Z"
+          },
+          "url": "https://api.github.com/users/usebruno",
+          "responseTime": 371,
+          "duration": 371,
+          "size": 1252
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.4379269,
+        "name": "01-github-api",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\01-github-api",
+        "path": "01-github-api.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "01-Scripting-Request-Test-Method.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com/",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive",
+            "Content-Length": "0",
+            "content-type": null,
+            "Authorization": "Bearer ********"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:13 GMT",
+            "content-length": "0",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "authorization": "Bearer ********",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": "",
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 404,
+          "duration": 404,
+          "size": 0
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.5707834,
+        "name": "01-Scripting-Request-Test-Method",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\01-Scripting-Request-Test-Method",
+        "path": "01-Scripting-Request-Test-Method.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "getToken.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com/",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "Content-Type": "application/json",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Content-Length": "113",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive"
+          },
+          "data": {
+            "status": "success",
+            "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.token_simulado_12345",
+            "expires_in": 3600
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:13 GMT",
+            "content-type": "application/json",
+            "content-length": "113",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": {
+            "status": "success",
+            "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.token_simulado_12345",
+            "expires_in": 3600
+          },
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 310,
+          "duration": 310,
+          "size": 113
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [
+          {
+            "description": "El status code debe ser 200",
+            "status": "pass",
+            "uid": "Vz4Fmd9eYyvFg2gJC4C7Z"
+          },
+          {
+            "description": "El token se guardó en la variable de entorno",
+            "status": "pass",
+            "uid": "RRaByzJxoPCNI4M7WmTzr"
+          },
+          {
+            "description": "Headers y rendimiento correctos",
+            "status": "pass",
+            "uid": "Ji1hV2wJWZPFpioB8_nYM"
+          }
+        ],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.6751655,
+        "name": "getToken",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\getToken",
+        "path": "getToken.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "RequestWithToken.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://httpbin.org",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "httpbin.org",
+            "Connection": "keep-alive",
+            "Authorization": "Bearer ********",
+            "content-type": null
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "access-control-allow-credentials": "true",
+            "access-control-allow-origin": "*",
+            "access-control-expose-headers": "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate",
+            "content-length": "8632",
+            "content-type": "text/html; charset=utf-8",
+            "x-content-type-options": "nosniff",
+            "date": "Sun, 13 Dec 2026 23:29:14 GMT"
+          },
+          "data": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <title>httpbin.org</title>\n    <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:400,700|Source+Code+Pro:300,600|Titillium+Web:400,600,700\"\n        rel=\"stylesheet\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/flasgger_static/swagger-ui.css\">\n    <link rel=\"icon\" type=\"image/png\" href=\"/static/favicon.ico\" sizes=\"64x64 32x32 16x16\" />\n    <style>\n        html {\n            box-sizing: border-box;\n            overflow: -moz-scrollbars-vertical;\n            overflow-y: scroll;\n        }\n\n        *,\n        *:before,\n        *:after {\n            box-sizing: inherit;\n        }\n\n        body {\n            margin: 0;\n            background: #fafafa;\n        }\n    </style>\n</head>\n\n<body>\n    <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" style=\"position:absolute;width:0;height:0\">\n        <defs>\n            <symbol viewBox=\"0 0 20 20\" id=\"unlocked\">\n                <path d=\"M15.8 8H14V5.6C14 2.703 12.665 1 10 1 7.334 1 6 2.703 6 5.6V6h2v-.801C8 3.754 8.797 3 10 3c1.203 0 2 .754 2 2.199V8H4c-.553 0-1 .646-1 1.199V17c0 .549.428 1.139.951 1.307l1.197.387C5.672 18.861 6.55 19 7.1 19h5.8c.549 0 1.428-.139 1.951-.307l1.196-.387c.524-.167.953-.757.953-1.306V9.199C17 8.646 16.352 8 15.8 8z\"></path>\n            </symbol>\n\n            <symbol viewBox=\"0 0 20 20\" id=\"locked\">\n                <path d=\"M15.8 8H14V5.6C14 2.703 12.665 1 10 1 7.334 1 6 2.703 6 5.6V8H4c-.553 0-1 .646-1 1.199V17c0 .549.428 1.139.951 1.307l1.197.387C5.672 18.861 6.55 19 7.1 19h5.8c.549 0 1.428-.139 1.951-.307l1.196-.387c.524-.167.953-.757.953-1.306V9.199C17 8.646 16.352 8 15.8 8zM12 8H8V5.199C8 3.754 8.797 3 10 3c1.203 0 2 .754 2 2.199V8z\"\n                />\n            </symbol>\n\n            <symbol viewBox=\"0 0 20 20\" id=\"close\">\n                <path d=\"M14.348 14.849c-.469.469-1.229.469-1.697 0L10 11.819l-2.651 3.029c-.469.469-1.229.469-1.697 0-.469-.469-.469-1.229 0-1.697l2.758-3.15-2.759-3.152c-.469-.469-.469-1.228 0-1.697.469-.469 1.228-.469 1.697 0L10 8.183l2.651-3.031c.469-.469 1.228-.469 1.697 0 .469.469.469 1.229 0 1.697l-2.758 3.152 2.758 3.15c.469.469.469 1.229 0 1.698z\"\n                />\n            </symbol>\n\n            <symbol viewBox=\"0 0 20 20\" id=\"large-arrow\">\n                <path d=\"M13.25 10L6.109 2.58c-.268-.27-.268-.707 0-.979.268-.27.701-.27.969 0l7.83 7.908c.268.271.268.709 0 .979l-7.83 7.908c-.268.271-.701.27-.969 0-.268-.269-.268-.707 0-.979L13.25 10z\"\n                />\n            </symbol>\n\n            <symbol viewBox=\"0 0 20 20\" id=\"large-arrow-down\">\n                <path d=\"M17.418 6.109c.272-.268.709-.268.979 0s.271.701 0 .969l-7.908 7.83c-.27.268-.707.268-.979 0l-7.908-7.83c-.27-.268-.27-.701 0-.969.271-.268.709-.268.979 0L10 13.25l7.418-7.141z\"\n                />\n            </symbol>\n\n\n            <symbol viewBox=\"0 0 24 24\" id=\"jump-to\">\n                <path d=\"M19 7v4H5.83l3.58-3.59L8 6l-6 6 6 6 1.41-1.41L5.83 13H21V7z\" />\n            </symbol>\n\n            <symbol viewBox=\"0 0 24 24\" id=\"expand\">\n                <path d=\"M10 18h4v-2h-4v2zM3 6v2h18V6H3zm3 7h12v-2H6v2z\" />\n            </symbol>\n\n        </defs>\n    </svg>\n\n\n    <div id=\"swagger-ui\">\n        <div data-reactroot=\"\" class=\"swagger-ui\">\n            <div>\n                <div class=\"information-container wrapper\">\n                    <section class=\"block col-12\">\n                        <div class=\"info\">\n                            <hgroup class=\"main\">\n                                <h2 class=\"title\">httpbin.org\n                                </h2>\n                                <pre class=\"base-url\">[ Base URL: httpbin.org/ ]</pre>\n                            </hgroup>\n                            <div class=\"description\">\n                                <div class=\"markdown\">\n                                    <p>A simple HTTP Request &amp; Response Service.\n                                    </p>\n                                </div>\n                            </div>\n                        </div>\n                        <!-- ADDS THE LOADER SPINNER -->\n                        <div class=\"loading-container\">\n                            <div class=\"loading\"></div>\n                        </div>\n\n                    </section>\n                </div>\n            </div>\n        </div>\n    </div>\n\n\n    <div class='swagger-ui'>\n        <div class=\"wrapper\">\n            <section class=\"clear\">\n            </section>\n        </div>\n    </div>\n\n\n\n    <script src=\"/flasgger_static/swagger-ui-bundle.js\"> </script>\n    <script src=\"/flasgger_static/swagger-ui-standalone-preset.js\"> </script>\n    <script src='/flasgger_static/lib/jquery.min.js' type='text/javascript'></script>\n    <script>\n\n        window.onload = function () {\n            \n\n            fetch(\"/spec.json\")\n                .then(function (response) {\n                    response.json()\n                        .then(function (json) {\n                            var current_protocol = window.location.protocol.slice(0, -1);\n                            if (json.schemes[0] != current_protocol) {\n                                // Switches scheme to the current in use\n                                var other_protocol = json.schemes[0];\n                                json.schemes[0] = current_protocol;\n                                json.schemes[1] = other_protocol;\n\n                            }\n                            json.host = window.location.host;  // sets the current host\n\n                            const ui = SwaggerUIBundle({\n                                spec: json,\n                                validatorUrl: null,\n                                queryConfigEnabled: false,\n                                dom_id: '#swagger-ui',\n                                deepLinking: true,\n                                docExpansion: \"none\",\n                                tagsSorter: \"alpha\",\n                                //operationsSorter: \"alpha\",\n                                presets: [\n                                    SwaggerUIBundle.presets.apis,\n                                    // yay ES6 modules ↘\n                                    Array.isArray(SwaggerUIStandalonePreset) ? SwaggerUIStandalonePreset : SwaggerUIStandalonePreset.default\n                                ],\n                                plugins: [\n                                    SwaggerUIBundle.plugins.DownloadUrl\n                                ],\n            \n            // layout: \"StandaloneLayout\"  // uncomment to enable the green top header\n        })\n\n        window.ui = ui\n\n        // uncomment to rename the top brand if layout is enabled\n        // $(\".topbar-wrapper .link span\").replaceWith(\"<span>httpbin</span>\");\n        })\n    })\n}\n    </script>  <div class='swagger-ui'>\n    <div class=\"wrapper\">\n        <section class=\"block col-12 block-desktop col-12-desktop\">\n            <div>\n\n                <h2>Other Utilities</h2>\n\n                <ul>\n                    <li>\n                        <a href=\"/forms/post\">HTML form</a> that posts to /post /forms/post</li>\n                </ul>\n\n                <h2>Usage limits</h2>\n\n                <ul>\n                    <li>On httpbin.org, each client IP can make about 17 requests per second, and 2 per second to the body-echo endpoints (<code>/post</code>, <code>/put</code>, <code>/patch</code>, <code>/delete</code>, <code>/anything</code> and the others that send your request body back).</li>\n                    <li>Request bodies can be up to 1 MiB.</li>\n                    <li>Over a limit, you get <code>429 Too Many Requests</code> with a <code>Retry-After</code> header: wait that many seconds before trying again.</li>\n                    <li>On httpbin.org, clients that keep exceeding the limits may be blocked for a while.</li>\n                    <li>A request that is too large or malformed gets a <code>4xx</code> response that says why.</li>\n                </ul>\n\n                <h2>Proxy headers</h2>\n\n                <p>httpbin.org sits behind proxies, so <code>/headers</code> and the <code>headers</code> field of every response hide the headers they add (<code>X-Forwarded-For</code>, <code>X-Real-Ip</code>, <code>Via</code> and similar). Add the query parameter <code>show_env</code> (<code>?show_env=1</code>, any value) to see them: <a href=\"/headers?show_env=1\">/headers?show_env=1</a>. It also shows cookies that are hidden by default.</p>\n\n                <br />\n                <br />\n            </div>\n        </section>\n    </div>\n</div>\n</body>\n\n</html>",
+          "url": "https://httpbin.org/",
+          "responseTime": 276,
+          "duration": 276,
+          "size": 8632
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.3898949,
+        "name": "RequestWithToken",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\RequestWithToken",
+        "path": "RequestWithToken.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "Sync requests.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com/",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive",
+            "Content-Length": "0",
+            "content-type": null
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:15 GMT",
+            "content-length": "0",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": "",
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 327,
+          "duration": 327,
+          "size": 0
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.719197,
+        "name": "Sync requests",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\Sync requests",
+        "path": "Sync requests.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "02-echo-bru.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com/",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Content-Length": "77",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive",
+            "content-type": "application/json"
+          },
+          "data": "{\n  \"title\": \"Bruno\",\n  \"msg\": \"Loved by developers. Built for developers.\"\n}"
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:15 GMT",
+            "content-type": "application/json",
+            "content-length": "77",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": {
+            "title": "Bruno",
+            "msg": "Loved by developers. Built for developers."
+          },
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 299,
+          "duration": 299,
+          "size": 77
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [
+          {
+            "uid": "Hkwd4pXVLlEEQ1mIlm1vH",
+            "lhsExpr": "res.status",
+            "rhsExpr": "eq 200",
+            "rhsOperand": "200",
+            "operator": "eq",
+            "status": "pass"
+          },
+          {
+            "uid": "AnwtRAeKdA3N8gqt-O0W8",
+            "lhsExpr": "res.body.title",
+            "rhsExpr": "eq Bruno",
+            "rhsOperand": "Bruno",
+            "operator": "eq",
+            "status": "pass"
+          }
+        ],
+        "testResults": [
+          {
+            "description": "body has title",
+            "status": "pass",
+            "uid": "S8GwZWkylupp-Env7dTXy"
+          },
+          {
+            "description": "200 status code",
+            "status": "pass",
+            "uid": "cPa8biy5zFbkv4uYuBGVF"
+          }
+        ],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.4330868,
+        "name": "02-echo-bru",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\02-echo-bru",
+        "path": "02-echo-bru.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "03-script-request.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Content-Length": "51",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive",
+            "content-type": null,
+            "Content-Type": "application/json"
+          },
+          "data": "{\"name\":\"Bruno\",\"msg\":\"I love opensource devtools\"}"
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:16 GMT",
+            "content-type": "application/json",
+            "content-length": "51",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": {
+            "name": "Bruno",
+            "msg": "I love opensource devtools"
+          },
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 324,
+          "duration": 324,
+          "size": 51
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.4899751,
+        "name": "03-script-request",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\03-script-request",
+        "path": "03-script-request.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "04-auth-request.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://httpbin.org/basic-auth/usebruno/1234",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "httpbin.org",
+            "Connection": "keep-alive",
+            "content-type": null,
+            "Authorization": "Basic ********"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "access-control-allow-credentials": "true",
+            "access-control-allow-origin": "*",
+            "access-control-expose-headers": "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate",
+            "content-length": "72",
+            "content-type": "application/json",
+            "x-content-type-options": "nosniff",
+            "date": "Sun, 13 Dec 2026 23:29:16 GMT"
+          },
+          "data": {
+            "authenticated": true,
+            "user": "usebruno",
+            "authorized": true
+          },
+          "url": "https://httpbin.org/basic-auth/usebruno/1234",
+          "responseTime": 233,
+          "duration": 233,
+          "size": 72
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.238123,
+        "name": "04-auth-request",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\04-auth-request",
+        "path": "04-auth-request.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "05-visualizer.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive",
+            "Content-Length": "0",
+            "content-type": null
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:16 GMT",
+            "content-length": "0",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": "",
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 352,
+          "duration": 352,
+          "size": 0
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.4607758,
+        "name": "05-visualizer",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\05-visualizer",
+        "path": "05-visualizer.yml",
+        "iterationIndex": 0
+      },
+      {
+        "test": {
+          "filename": "Response query.yml"
+        },
+        "request": {
+          "method": "POST",
+          "url": "https://echo.usebruno.com/",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "Content-Type": "application/json",
+            "User-Agent": "bruno-runtime/4.4.0",
+            "Content-Length": "194",
+            "Accept-Encoding": "gzip, compress, deflate, br",
+            "Host": "echo.usebruno.com",
+            "Connection": "keep-alive"
+          },
+          "data": {
+            "customer": {
+              "address": {
+                "city": "bangalore"
+              },
+              "orders": [
+                {
+                  "id": "order-1",
+                  "items": [
+                    {
+                      "id": 1,
+                      "amount": 10
+                    },
+                    {
+                      "id": 2,
+                      "amount": 20
+                    }
+                  ]
+                },
+                {
+                  "id": "order-2",
+                  "items": [
+                    {
+                      "id": 3,
+                      "amount": 30
+                    },
+                    {
+                      "id": 4,
+                      "amount": 40
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {
+            "server": "nginx/1.30.7",
+            "date": "Sun, 13 Dec 2026 23:29:17 GMT",
+            "content-type": "application/json",
+            "content-length": "194",
+            "connection": "keep-alive",
+            "host": "echo.usebruno.com:443",
+            "x-real-ip": "190.212.210.98",
+            "x-forwarded-for": "190.212.210.98",
+            "x-forwarded-proto": "https",
+            "accept": "application/json, text/plain, */*",
+            "user-agent": "bruno-runtime/4.4.0",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "strict-transport-security": "max-age=63072000; includeSubdomains",
+            "x-frame-options": "DENY",
+            "x-content-type-options": "nosniff"
+          },
+          "data": {
+            "customer": {
+              "address": {
+                "city": "bangalore"
+              },
+              "orders": [
+                {
+                  "id": "order-1",
+                  "items": [
+                    {
+                      "id": 1,
+                      "amount": 10
+                    },
+                    {
+                      "id": 2,
+                      "amount": 20
+                    }
+                  ]
+                },
+                {
+                  "id": "order-2",
+                  "items": [
+                    {
+                      "id": 3,
+                      "amount": 30
+                    },
+                    {
+                      "id": 4,
+                      "amount": 40
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "url": "https://echo.usebruno.com/",
+          "responseTime": 304,
+          "duration": 304,
+          "size": 194
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [
+          {
+            "description": "city is bangalore",
+            "status": "pass",
+            "uid": "pPLlby31LxtbpEGV6mcaD"
+          }
+        ],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.5104513,
+        "name": "Response query",
+        "suitename": "D:\\NOVACOMP\\Plan de Capacitaciön Pega\\Bruno\\Bruno Starter Guide\\Response query",
+        "path": "Response query.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 10,
+      "passedRequests": 10,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 2,
+      "passedAssertions": 2,
+      "failedAssertions": 0,
+      "totalTests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

@@ -1,0 +1,35 @@
+info:
+  name: 01-Scripting-Request-Test-Method
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseURL}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: before-request
+      code: |-
+        const envName = bru.getEnvName();
+        console.log("Current environment:", envName);
+
+        const baseUrl = bru.getEnvVar("baseURL");
+        console.log("Base URL:", baseUrl);
+        // Output: "https://api.staging.example.com"
+
+        const token = bru.getEnvVar("access_token");
+        req.setHeader("Authorization", "Bearer " + token);
+
+
+        const url = req.getUrl();
+        console.log("Request URL:", url);
+        // Output: "https://echo.usebruno.com"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

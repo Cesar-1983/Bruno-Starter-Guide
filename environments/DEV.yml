@@ -1,0 +1,6 @@
+name: DEV
+variables:
+  - name: baseURL
+    value: https://echo.usebruno.com/
+  - name: access_token
+    value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.token_simulado_12345
